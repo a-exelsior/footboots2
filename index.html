@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <style>
+    body {
+      background-color: lightblue;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      color: #333;
+    }
+    #head {
+      background-color: #f8f8f8;
+      padding: 10px 0;
+      border-bottom: 2px solid #ddd;
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    }
+    #lala {
+      color: #222;
+      font-size: 32px;
+      margin-bottom: 10px;
+      text-transform: capitalize;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+      font-family: 'sans-serif', sans-serif , Arial, Helvetica, sans-serif;
+      letter-spacing: 1px;
+      line-height: 1.2;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 0;
+    }
+    #bolo {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+      margin: 0 auto;
+      max-width: 600px;
+      text-align: center;
+      font-family: 'Verdana', sans-serif;
+      letter-spacing: 0.5px;
+      margin-top: 20px;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+      font-weight: normal;
+      padding: 0 10px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      border: 1px solid #eee;
+      text-align: justify;
+      text-justify: inter-word;
+      text-transform: none;
+      margin-bottom: 20px;
+      word-spacing: 1px;
+      hyphens: auto;
+      text-decoration: none;
+      text-indent: 0;
+      white-space: normal;
+      overflow-wrap: break-word;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #444;
+      text-align: center;
+      font-family: 'Tahoma', sans-serif;
+      letter-spacing: 0.4px;
+      margin-top: 0;
+      padding: 15px;
+      background-color: #fff;
+      border-radius: 5px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      border: 1px solid #ddd;
+      text-transform: none;
+      text-decoration: none;
+      text-indent: 0;
+      white-space: normal;
+      overflow-wrap: break-word;
+      word-spacing: 1px;
+      hyphens: auto;
+      margin-bottom: 20px;
+      font-weight: normal;
+      text-align: center;
+      font-family: 'Verdana', sans-serif;
+      letter-spacing: 0.5px;
+      margin-top: 20px;
+      text-shadow: 1px 1px 2px rgba(0, 0
+, 0, 0.05);
+      font-size: 16px;
+      line-height: 1.5;
+      color: #444;
+      text-align: center;
+      font-family: 'Tahoma', sans-serif;
+      letter-spacing: 0.4px;
+      margin-top: 0;
+      padding: 15px;
+      background-color: #fff;
+      border-radius: 5px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      border: 1px solid #ddd;
+      text-transform: none;
+      text-decoration: none;
+      text-indent: 0;
+      white-space: normal;
+      overflow-wrap: break-word;
+      word-spacing: 1px;
+      hyphens: auto;
+      margin-bottom: 20px;
+      font-weight: normal;
+      text-align: center;
+      font-family: 'Verdana', sans-serif;
+      letter-spacing: 0.5px;
+      margin-top: 20px;
+      text-shadow: 1px 1px 2px rgba(0, 0
+, 0, 0.05);
+      font-size: 16px;
+      line-height: 1.5;
+      color: #444;
+      text-align: center;
+      font-family: 'Tahoma', sans-serif;
+      letter-spacing: 0.4px;
+      margin-top: 0;
+      padding: 15px;
+      background-color: #fff;
+      border-radius: 5px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      border: 1px solid #ddd;
+      text-transform: none;
+      text-decoration: none;
+      text-indent: 0;
+      white-space: normal;
+      overflow-wrap: break-word;
+      word-spacing: 1px;
+      hyphens: auto;
+      margin-bottom: 20px;
+      font-weight: normal;
+    }
+    img {
+      max-width: 50%;
+      max-height: 50%;
+      height: 60%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 20px;
+      transition: transform 0.3s ease;
+        }
+        #video {
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      align-items: left;
+        }
+        #lalba{
+      color: #222;
+      font-size: 24px;
+      margin-bottom: 10px;
+      text-transform: capitalize;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+      font-family: 'sans-serif', sans-serif , Arial, Helvetica, sans-serif;
+      letter-spacing: 1px;
+      line-height: 1.2;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 0;
+      align-items: right;
+        }
+  </style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mercurial superfly 10 academy high top football boot</title>
+</head>
+<body>
+  <h1 id="lala">mercurial superfly 10 academy high top football boot</h1>
+  <p id="bolo">Experience unparalleled performance and style with the Mercurial Superfly 10 Academy</p>
+  <img id="img1" src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/2ce6abb9-f17a-47dd-a8a4-3ac6e8ce5b44/ZM+SUPERFLY+10+ACAD+SG-PRO+AC.png" alt="Mercurial Superfly 10 Academy High Top Football Boot">
+    <p id="bolo">These are my favourite football boots. the reason I want these is so that I can kick hard.</p>
+  <img id="img1" src="https://images.prodirectsport.com/ProductImages/Main/1034695_Main_1990890.jpg" alt="Mercurial Superfly 10 Academy High Top Football Boot Side View">
+  <img id="img1" src="https://images.prodirectsport.com/ProductImages/Main/1034722_Main_1996045.jpg" alt="Mercurial Superfly 10 Academy High Top Football Boot Back View">
+  <p id="bolo">these are more like the shoes I like. The other two boots have more variety and color. If you wnat to make your own boots and buy them visit www.nike.com</p>
+  <h3 id="heap">here is a slideshow gallery</h3>
+  
+<html>
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  vertical-align: middle;
+}
+
+/* Position the image container (needed to position the left and right arrows) */
+.container {
+  position: relative;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+
+.next:hover {
+  background-color: white;
+
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Container for image text */
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Six columns side by side */
+.column {
+  float: left;
+  width: 16.66%;
+}
+
+/* Add a transparency effect for thumnbail images */
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+</style>
+<body>
+
+<h2 style="text-align:center">Slideshow Gallery</h2>
+
+<div class="container">
+  <div class="mySlides">
+    <div class="numbertext">1 / 6</div>
+    <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/2ce6abb9-f17a-47dd-a8a4-3ac6e8ce5b44/ZM+SUPERFLY+10+ACAD+SG-PRO+AC.png" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 6</div>
+    <img src="https://images.prodirectsport.com/ProductImages/Main/1034695_Main_1990890.jpg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 6</div>
+    <img src="https://images.prodirectsport.com/ProductImages/Main/1034722_Main_1996045.jpg" style="width:100%">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">4 / 6</div>
+    <img src="https://images.prodirectsport.com/ProductImages/Main/1034713_Main_1994226.jpg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">5 / 6</div>
+    <img src="https://images.prodirectsport.com/ProductImages/Main/1034823_Main_1999224.jpg" style="width:100%">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">6 / 6</div>
+    <img src="https://images.prodirectsport.com/ProductImages/Main/1036468_Main_2030346.jpg" style="width:100%">
+  </div>
+    
+  <a class="next" onclick="plusSlides(1)">❯</a>
+
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/2ce6abb9-f17a-47dd-a8a4-3ac6e8ce5b44/ZM+SUPERFLY+10+ACAD+SG-PRO+AC.png" style="width:100%" onclick="currentSlide(1)" alt="">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="https://images.prodirectsport.com/ProductImages/Main/1034695_Main_1990890.jpg" style="width:100%" onclick="currentSlide(2)" alt="">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="https://images.prodirectsport.com/ProductImages/Main/1034722_Main_1996045.jpg" style="width:100%" onclick="currentSlide(3)" alt="">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="https://images.prodirectsport.com/ProductImages/Main/1034713_Main_1994226.jpg" style="width:100%" onclick="currentSlide(4)" alt="">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="https://images.prodirectsport.com/ProductImages/Main/1034823_Main_1999224.jpg" style="width:100%" onclick="currentSlide(5)" alt="">
+    </div>    
+    <div class="column">
+      <img class="demo cursor" src="https://images.prodirectsport.com/ProductImages/Main/1036468_Main_2030346.jpg" style="width:100%" onclick="currentSlide(6)" alt="">
+    </div>
+  </div>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+</script>
+    
+</body>
+</html>
+
+  <h3 id="lalba">here is a youtube video / turtorial</h3>
+  <iframe width="993" height="337" src="https://www.youtube.com/embed/hIXa7fzYLfo" title="Ranking EVERY Single Nike Football Boot in 2025" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" id="video" allowfullscreen></iframe>
+</html>
